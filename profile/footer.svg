@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#071318"/>
+      <stop offset="50%" stop-color="#0b1f28"/>
+      <stop offset="100%" stop-color="#071318"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="900" height="84" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="900" height="84" fill="url(#fbg)"/>
+    <path d="M-30 34 Q 140 12 310 34 T 650 32 T 940 28 L 940 90 L -30 90 Z" fill="#0d2530" fill-opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -16,0; 0,0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-30 40 Q 150 22 330 40 T 690 36 T 940 38" fill="none" stroke="url(#fline)" stroke-width="1.4"/>
+    <text x="450" y="61" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" letter-spacing="0.6">built from the Black Sea coast · Samsun, Türkiye</text>
+  </g>
+</svg>

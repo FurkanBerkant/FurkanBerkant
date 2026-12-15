@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 162" width="900" height="162" role="img" aria-label="Backend System Architecture Snapshot">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09151c"/>
+      <stop offset="50%" stop-color="#0b1b24"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="stageLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="160.5" rx="14" fill="url(#archBg)" stroke="#1e3a46" stroke-width="1.1"/>
+
+  <text x="26" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#5eead4" letter-spacing="1.2">PRODUCTION PIPELINE — END-TO-END OWNERSHIP</text>
+  <text x="874" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#64748b">build · move · store · observe</text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(26, 48)">
+    <rect width="190" height="90" rx="10" fill="#0d222c" stroke="#1e4d5c" stroke-width="1"/>
+    <rect x="0" y="0" width="190" height="3" rx="1.5" fill="#22d3ee"/>
+    <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#67e8f9">01 / BUILD</text>
+    <text x="14" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Services &amp; APIs</text>
+    <text x="14" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">Java 17/21 · Spring Boot</text>
+    <text x="14" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">REST · gRPC · Protobuf</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="216" y1="93" x2="245" y2="93" stroke="#1e4d5c" stroke-width="1.6"/>
+  <circle r="3" fill="#22d3ee" opacity="0">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M216,93 L245,93"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 2 -->
+  <g transform="translate(245, 48)">
+    <rect width="190" height="90" rx="10" fill="#0d222c" stroke="#1e4d5c" stroke-width="1"/>
+    <rect x="0" y="0" width="190" height="3" rx="1.5" fill="#2dd4bf"/>
+    <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#5eead4">02 / MOVE</text>
+    <text x="14" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Event Streaming</text>
+    <text x="14" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">Apache Kafka · Consumers</text>
+    <text x="14" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">Producers · Async Loading</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="435" y1="93" x2="464" y2="93" stroke="#1e4d5c" stroke-width="1.6"/>
+  <circle r="3" fill="#2dd4bf" opacity="0">
+    <animateMotion dur="2.2s" begin="0.7s" repeatCount="indefinite" path="M435,93 L464,93"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 3 -->
+  <g transform="translate(464, 48)">
+    <rect width="190" height="90" rx="10" fill="#0d222c" stroke="#1e4d5c" stroke-width="1"/>
+    <rect x="0" y="0" width="190" height="3" rx="1.5" fill="#38bdf8"/>
+    <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#7dd3fc">03 / STORE</text>
+    <text x="14" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Data &amp; Caching</text>
+    <text x="14" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">PostgreSQL · Cassandra</text>
+    <text x="14" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">Redis · Caffeine · Liquibase</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="654" y1="93" x2="683" y2="93" stroke="#1e4d5c" stroke-width="1.6"/>
+  <circle r="3" fill="#38bdf8" opacity="0">
+    <animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite" path="M654,93 L683,93"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 4 -->
+  <g transform="translate(683, 48)">
+    <rect width="191" height="90" rx="10" fill="#0d222c" stroke="#1e4d5c" stroke-width="1"/>
+    <rect x="0" y="0" width="191" height="3" rx="1.5" fill="#14b8a6"/>
+    <text x="14" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#5eead4">04 / SHIP &amp; SEE</text>
+    <text x="14" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">GitOps &amp; Metrics</text>
+    <text x="14" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">Docker · K8s · Helm · Argo</text>
+    <text x="14" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#94a3b8">Prometheus · Grafana · Loki</text>
+  </g>
+</svg>

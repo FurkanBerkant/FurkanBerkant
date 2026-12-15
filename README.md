@@ -1,173 +1,179 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Berkant%20Kubat&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Engineer%20%7C%20Distributed%20Systems&descSize=18&descAlignY=58&animation=fadeIn" width="100%"/>
+<a href="https://furkanberkant.github.io/">
+  <img src="./profile/hero.svg" width="100%" alt="Berkant Kubat — Software Engineer"/>
+</a>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=760&lines=Java+%26+Spring+Boot+Backend+Development;Microservices+%26+Event-Driven+Systems;Kafka+%7C+Redis+%7C+PostgreSQL;Distributed+Systems+%7C+System+Design+%7C+AWS)](https://git.io/typing-svg)
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-berkantkubat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/berkantkubat/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://furkanberkant.github.io/)
-[![Email](https://img.shields.io/badge/Gmail-berkantkubat.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:berkantkubat.dev@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=FurkanBerkant&color=7C3AED&style=for-the-badge&label=Profile+Views)](https://github.com/FurkanBerkant)
+[![Portfolio](https://img.shields.io/badge/Portfolio-furkanberkant.github.io-0b1f28?style=for-the-badge&logo=google-chrome&logoColor=2dd4bf&labelColor=071318)](https://furkanberkant.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-berkantkubat-0b1f28?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=071318)](https://www.linkedin.com/in/berkantkubat/)
+[![Email](https://img.shields.io/badge/Email-berkantkubat.dev@gmail.com-0b1f28?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=071318)](mailto:berkantkubat.dev@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=FurkanBerkant&color=14b8a6&style=for-the-badge&label=Views&labelColor=071318)](https://github.com/FurkanBerkant)
 
 </div>
 
----
+<br/>
 
-## 🧑‍💻 About Me
+## About
 
-> **Software Engineer** focused on building reliable Java backend systems.
+I'm a **Software Engineer** with ~2.5 years of production backend experience, primarily building **Java & Spring Boot** microservices and event-driven systems.
 
-I work primarily with **Java & Spring Boot**, with professional experience in **microservice** and **event-driven** architectures. I enjoy understanding how backend systems behave beyond the happy path — from asynchronous communication and caching to data consistency, deployment, and observability.
+My background covers the full service lifecycle — from **REST/gRPC APIs** and **Kafka telemetry pipelines** to **PostgreSQL/Cassandra/Redis**, **Kubernetes GitOps deployments**, and **Prometheus/Grafana observability**. I care less about chasing buzzwords and more about understanding how systems behave under real failure modes, trade-offs, and scale.
 
-My current focus is strengthening the engineering fundamentals behind **distributed systems, system design, Domain-Driven Design, and cloud architecture**.
+> **Currently deepening:** Distributed Systems · System Design · Domain-Driven Design · AWS · Cybersecurity
 
-```java
-public class BerkantKubat {
+<br/>
 
-    private final String role     = "Software Engineer";
-    private final String focus    = "Java Backend Engineering";
-    private final String location = "Türkiye 🇹🇷";
-
-    private final List<String> professionalStack = List.of(
-        "Java & Spring Boot",
-        "Apache Kafka & Redis",
-        "PostgreSQL & Cassandra",
-        "Docker & Kubernetes",
-        "ArgoCD, Prometheus & Grafana"
-    );
-
-    private final List<String> currentlyDeepening = List.of(
-        "Distributed Systems",
-        "Domain-Driven Design",
-        "System Design",
-        "AWS"
-    );
-
-    public String contact() {
-        return "berkantkubat.dev@gmail.com";
-    }
-}
-```
-
----
-
-## 🛠️ Tech Stack
+## Production Pipeline
 
 <div align="center">
-
-### ☕ Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### 📨 Messaging, Data & Caching
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Apache Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apache-cassandra&logoColor=white)
-
-### ☁️ Platform & Delivery
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-### 📊 Observability
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### 📚 Currently Deepening
-![AWS](https://img.shields.io/badge/AWS-Learning-232F3E?style=for-the-badge&logo=amazon-web-services&logoColor=white)
-![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-Deepening-7C3AED?style=for-the-badge)
-![DDD](https://img.shields.io/badge/Domain--Driven_Design-Deepening-7C3AED?style=for-the-badge)
-![System Design](https://img.shields.io/badge/System_Design-Deepening-7C3AED?style=for-the-badge)
-
+  <img src="./profile/architecture.svg" width="100%" alt="Production Pipeline — Build, Move, Store, Ship & See"/>
 </div>
 
----
+<br/>
 
-## ⚙️ What I Build & Work With
+## Experience Highlights
 
 <table>
   <tr>
-    <td valign="top" width="50%">
+    <td valign="top" width="58%">
 
-### 🏗️ Microservices
-Working with Java and Spring Boot services in microservice environments, with a focus on clear responsibilities, maintainable boundaries, and reliable service communication.
+### Comodif · `Software Engineer`
+<sub>Oct 2023 – Feb 2026 · Remote</sub>
 
-</td>
-    <td valign="top" width="50%">
-
-### 📡 Event-Driven Systems
-Using Apache Kafka for asynchronous communication between services and reasoning about producers, consumers, event flows, retries, and failure scenarios.
-
-</td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-
-### ⚡ Data & Performance
-Working with PostgreSQL, Cassandra, and Redis while thinking about caching, query behavior, consistency, and the trade-offs behind data-access decisions.
+- Built and maintained **Java & Spring Boot** microservices and REST APIs for connected-vehicle products (**AracımCepte**, **Fiat Yol Arkadaşım**).
+- Developed **Kafka** producers, consumers, and custom **Cassandra** storage handlers on a telemetry pipeline serving a platform with **60,000+ registered devices**.
+- Improved endpoint response times via parallel data loading, **Redis / Caffeine** caching, and **PostgreSQL** query tuning.
+- Set up **Prometheus & Grafana** dashboards and Slack alerts for Kafka consumer lag and service health.
+- Containerized and deployed services with **Docker, Kubernetes, Helm & Argo CD**; refined **GitHub Actions** CI/CD flows.
+- Contributed to **Mobiqu**'s cold-chain tracking and order POC demo, independently handling the technical side of cross-company meetings.
 
 </td>
-    <td valign="top" width="50%">
+    <td valign="top" width="42%">
 
-### 🔭 Platform & Observability
-Running containerized services with Docker and Kubernetes, using ArgoCD for delivery workflows and Prometheus/Grafana for monitoring and observability.
+### Otoparcasan · `Software Developer`
+<sub>Jan 2021 – May 2021</sub>
+
+- Automated XML product and order integrations across **N11**, **GittiGidiyor**, and **Hepsiburada**.
+- Replaced manual Excel inventory and sales reporting with automated **Python** scripts.
+
+<br/>
+
+### Education
+**Karadeniz Technical University**  
+B.Sc. in Statistics & Computer Science  
+<sub>Graduated July 2023</sub>
 
 </td>
   </tr>
 </table>
 
----
+<br/>
 
-## 📊 GitHub Stats
+## Selected Projects
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+
+### [ReelShelf](https://github.com/FurkanBerkant/reelShelf)
+Personal film and book archive combining a **Spring Boot** REST API with a clean frontend ([UI repo](https://github.com/FurkanBerkant/reelshelf-frontend)). Enforces per-user ownership checks at the API layer.
+
+`Java 17` · `Spring Boot` · `PostgreSQL`
+
+</td>
+    <td valign="top" width="50%">
+
+### [Fund Search](https://github.com/FurkanBerkant/fund-search-service)
+Investment fund search API that imports Excel data via Apache POI into **PostgreSQL** and indexes it in **Elasticsearch** in the background, weighting exact code matches and fuzzy name queries.
+
+`Java 21` · `Spring Boot` · `Elasticsearch` · `MapStruct`
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+
+### [Randevio](https://github.com/FurkanBerkant/Modular-SaaS-Enterprise)
+Modular monolith study exploring event-driven boundaries between appointments and billing inside a single application using **Spring Modulith**.
+
+`Java 21` · `Spring Modulith` · `MongoDB`
+
+</td>
+    <td valign="top" width="50%">
+
+### [NewDrive](https://github.com/FurkanBerkant/newdrive)
+Personal file workspace supporting quotas, previews, and retryable cleanup — keeping **SQLite** records until storage confirms deletion.
+
+`TypeScript` · `Express` · `SQLite`
+
+</td>
+  </tr>
+</table>
+
+<p align="center">
+  Also shipped: <a href="https://tugrulhukuk.av.tr/"><strong>Tuğrul Hukuk</strong></a> <sub>(Next.js · TypeScript · JSON-LD · live site)</sub> &nbsp;·&nbsp; <a href="https://furkanberkant.github.io/"><strong>Personal Portfolio</strong></a> <sub>(Coast interactive edition)</sub>
+</p>
+
+<br/>
+
+## Tech Stack
+
+| Layer | Tools |
+|:---|:---|
+| **Backend** | `Java 17` · `Java 21` · `Spring Boot` · `Spring Cloud` · `JPA / Hibernate` · `REST API` · `Python` |
+| **Messaging & RPC** | `Apache Kafka` · `gRPC` · `Protobuf` |
+| **Data & Caching** | `PostgreSQL` · `Apache Cassandra` · `Redis` · `Caffeine` · `Liquibase` |
+| **Delivery & Ops** | `Docker` · `Kubernetes` · `Helm` · `Argo CD` · `GitHub Actions` |
+| **Observability** | `Prometheus` · `Grafana` · `Loki` |
+| **Currently Exploring** | `AWS` · `Distributed Systems` · `System Design` · `DDD` · `Cybersecurity` |
+
+<br/>
+
+## Certifications
+
+| Certificate | Provider | Year |
+|:---|:---|:---:|
+| Introduction to Containers with Docker, Kubernetes & OpenShift | IBM | `2026` |
+| Introduction to DevOps | IBM / Coursera | `2025` |
+| Introduction to Agile Development and Scrum | IBM / Coursera | `2025` |
+
+<br/>
+
+## GitHub Activity
 
 <div align="center">
-  <img height="175em" src="./profile/stats.svg" alt="Berkant Kubat's GitHub Stats"/>
-  <img height="175em" src="./profile/top-langs.svg" alt="Most Used Languages"/>
+  <img height="165" src="./profile/stats.svg" alt="Berkant Kubat's GitHub Stats"/>
+  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages"/>
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/FurkanBerkant/FurkanBerkant/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FurkanBerkant/FurkanBerkant/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FurkanBerkant/FurkanBerkant/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/FurkanBerkant/FurkanBerkant/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
----
-
-## 🎓 Education & Certifications
-
-🎓 **B.Sc. Statistics & Computer Science** — *Karadeniz Technical University* `2019 – 2023`
-
 <br/>
 
-| Certificate | Provider | Domain |
-|-------------|----------|--------|
-| Spring Boot Development | Amigoscode | Backend Engineering |
-| Java Backend Web Development | Patika.dev | Web Development |
-| Cybersecurity Fundamentals | IBM | Security |
-| DevOps & Agile Practices | IBM | DevOps |
-
----
-
-## 🤝 Let's Connect
+## Let's Connect
 
 <div align="center">
 
-Open to **Java Backend / Software Engineer opportunities** and conversations around backend systems, distributed architectures, and software engineering.
+Open to **Software Engineer / Backend** roles and thoughtful conversations about distributed systems, architecture, and real-world engineering trade-offs.
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/berkantkubat/)
-[![Portfolio](https://img.shields.io/badge/Check_Out_My_Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://furkanberkant.github.io/)
-[![Email](https://img.shields.io/badge/Drop_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:berkantkubat.dev@gmail.com)
+[![Explore Portfolio](https://img.shields.io/badge/Explore_Portfolio-14b8a6?style=for-the-badge&logo=google-chrome&logoColor=071318&labelColor=071318)](https://furkanberkant.github.io/)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-22d3ee?style=for-the-badge&logo=linkedin&logoColor=071318&labelColor=071318)](https://www.linkedin.com/in/berkantkubat/)
+[![Send an Email](https://img.shields.io/badge/Send_an_Email-38bdf8?style=for-the-badge&logo=gmail&logoColor=071318&labelColor=071318)](mailto:berkantkubat.dev@gmail.com)
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img src="./profile/footer.svg" width="100%" alt="Built from the Black Sea coast · Samsun, Türkiye"/>
 
 </div>
