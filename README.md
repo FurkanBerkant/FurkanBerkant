@@ -58,55 +58,10 @@ My background covers the full service lifecycle — from **REST/gRPC APIs** and 
 - Automated XML product and order integrations across **N11**, **GittiGidiyor**, and **Hepsiburada**.
 - Replaced manual Excel inventory and sales reporting with automated **Python** scripts.
 
-<br/>
-
-### Education
-**Karadeniz Technical University**  
-B.Sc. in Statistics & Computer Science  
-<sub>Graduated July 2023</sub>
-
 </td>
   </tr>
 </table>
 
-<br/>
-
-## Selected Projects
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-
-### [ReelShelf](https://github.com/FurkanBerkant/reelShelf)
-Personal film and book archive combining a **Spring Boot** REST API with a clean frontend ([UI repo](https://github.com/FurkanBerkant/reelshelf-frontend)). Enforces per-user ownership checks at the API layer.
-
-`Java 17` · `Spring Boot` · `PostgreSQL`
-
-</td>
-    <td valign="top" width="50%">
-
-### [Fund Search](https://github.com/FurkanBerkant/fund-search-service)
-Investment fund search API that imports Excel data via Apache POI into **PostgreSQL** and indexes it in **Elasticsearch** in the background, weighting exact code matches and fuzzy name queries.
-
-`Java 21` · `Spring Boot` · `Elasticsearch` · `MapStruct`
-
-</td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-
-### [Randevio](https://github.com/FurkanBerkant/Modular-SaaS-Enterprise)
-Modular monolith study exploring event-driven boundaries between appointments and billing inside a single application using **Spring Modulith**.
-
-`Java 21` · `Spring Modulith` · `MongoDB`
-
-</td>
-    <td valign="top" width="50%">
-
-### [NewDrive](https://github.com/FurkanBerkant/newdrive)
-Personal file workspace supporting quotas, previews, and retryable cleanup — keeping **SQLite** records until storage confirms deletion.
-
-`TypeScript` · `Express` · `SQLite`
 
 </td>
   </tr>
@@ -130,23 +85,6 @@ Personal file workspace supporting quotas, previews, and retryable cleanup — k
 | **Currently Exploring** | `AWS` · `Distributed Systems` · `System Design` · `DDD` · `Cybersecurity` |
 
 <br/>
-
-## Certifications
-
-| Certificate | Provider | Year |
-|:---|:---|:---:|
-| Introduction to Containers with Docker, Kubernetes & OpenShift | IBM | `2026` |
-| Introduction to DevOps | IBM / Coursera | `2025` |
-| Introduction to Agile Development and Scrum | IBM / Coursera | `2025` |
-
-<br/>
-
-## GitHub Activity
-
-<div align="center">
-  <img height="165" src="./profile/stats.svg" alt="Berkant Kubat's GitHub Stats"/>
-  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages"/>
-</div>
 
 <br/>
 
